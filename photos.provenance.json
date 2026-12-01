@@ -1,0 +1,540 @@
+{
+  "about": "Provenance of every bundled photograph of event-catering-company-the-pass: real stock photographs from Pexels, each checked on its page (photographer, licence) and in the frame used (no recognisable people, brands, signage or house numbers). Originals are kept unchanged in the collection's git-ignored masters/event-catering-company-the-pass/ folder; sha256 identifies each. Retouching is non-generative only. No photograph here is AI-generated.",
+  "recordedAt": "2026-11-29",
+  "originals": [
+    {
+      "master": "pexels-5638329.jpg",
+      "source": "pexels",
+      "pexelsId": 5638329,
+      "page": "https://www.pexels.com/photo/high-angle-shot-of-a-dining-table-5638329/",
+      "photographer": "Askar Abayev",
+      "photographerProfile": "https://www.pexels.com/@askar-abayev/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/5638329/pexels-photo-5638329.jpeg",
+      "downloadedAt": "2026-11-29",
+      "width": 8167,
+      "height": 5445,
+      "sha256": "c3eeb06a795a4119ef9fee361ab99da875c3c3591d7849ade3b54e31dffe8d0b",
+      "generated": false,
+      "uses": [
+        {
+          "id": "table-from-above",
+          "crop": null,
+          "retouch": [],
+          "alt": "A long wooden table in a garden seen from directly above: a white runner down the middle with bruschetta on a board, a grain salad, potatoes and mushrooms, fruit, candles and jugs, and plates with knotted linen napkins on both sides."
+        }
+      ]
+    },
+    {
+      "master": "pexels-15671410.jpg",
+      "source": "pexels",
+      "pexelsId": 15671410,
+      "page": "https://www.pexels.com/photo/hand-in-glove-putting-food-on-plates-15671410/",
+      "photographer": "Luis Becerra Fotógrafo",
+      "photographerProfile": "https://www.pexels.com/@luisbecerrafotografo/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/15671410/pexels-photo-15671410.jpeg",
+      "downloadedAt": "2026-11-29",
+      "width": 3936,
+      "height": 2624,
+      "sha256": "28169faa893136bc904b41a1f9267b411071294809bcfbc5597d9c4ccf34a33f",
+      "generated": false,
+      "uses": [
+        {
+          "id": "plates-on-the-pass",
+          "crop": null,
+          "retouch": [],
+          "alt": "Rows of white plates on a stainless-steel counter in a kitchen, each with a wrapped parcel of food, and a gloved hand setting one in place."
+        }
+      ]
+    },
+    {
+      "master": "pexels-4959842.jpg",
+      "source": "pexels",
+      "pexelsId": 4959842,
+      "page": "https://www.pexels.com/photo/finger-food-in-small-glasses-on-table-4959842/",
+      "photographer": "Kseniia Lopyreva",
+      "photographerProfile": "https://www.pexels.com/@kseniia-lopyreva-3299160/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/4959842/pexels-photo-4959842.jpeg",
+      "downloadedAt": "2026-11-29",
+      "width": 3840,
+      "height": 5760,
+      "sha256": "780f163ed5250a33bfd286adf8e80bce2a6f1ac648ff19fc81bd74c94d91109e",
+      "generated": false,
+      "uses": [
+        {
+          "id": "canapes-in-glasses",
+          "crop": null,
+          "retouch": [],
+          "alt": "Small glasses of finger food on picks — grapes, cheese, prawns and olives — set out in rows on a white table."
+        }
+      ]
+    },
+    {
+      "master": "pexels-1640770.jpg",
+      "source": "pexels",
+      "pexelsId": 1640770,
+      "page": "https://www.pexels.com/photo/photo-of-vegetable-salad-in-bowls-1640770/",
+      "photographer": "Ella Olsson",
+      "photographerProfile": "https://www.pexels.com/@ella-olsson-572949/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/1640770/pexels-photo-1640770.jpeg",
+      "downloadedAt": "2026-11-29",
+      "width": 6240,
+      "height": 4160,
+      "sha256": "a09c4592827d42164165b15ea52c791539f40ec3f332126f43ebc4f6e88f1c0d",
+      "generated": false,
+      "uses": [
+        {
+          "id": "bowls-in-the-sun",
+          "crop": null,
+          "retouch": [],
+          "alt": "Two bowls of rice, roasted vegetables, avocado and herbs seen from above on a pale table in sunlight, with lime wedges, an avocado half and a glass of water."
+        }
+      ]
+    },
+    {
+      "master": "pexels-5638469.jpg",
+      "source": "pexels",
+      "pexelsId": 5638469,
+      "page": "https://www.pexels.com/photo/cooked-food-on-the-table-5638469/",
+      "photographer": "Askar Abayev",
+      "photographerProfile": "https://www.pexels.com/@askar-abayev/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/5638469/pexels-photo-5638469.jpeg",
+      "downloadedAt": "2026-11-29",
+      "width": 5000,
+      "height": 3333,
+      "sha256": "dde681370139058530e1b97de5d83352909154b6656b41255d5dee36198b6ead",
+      "generated": false,
+      "uses": [
+        {
+          "id": "bruschetta-and-grains",
+          "crop": null,
+          "retouch": [],
+          "alt": "Bruschetta with tomato, mozzarella and olives on a long board beside a dish of grain salad with avocado and quail eggs, on a white table runner with candles and glasses."
+        }
+      ]
+    },
+    {
+      "master": "pexels-2977515.jpg",
+      "source": "pexels",
+      "pexelsId": 2977515,
+      "page": "https://www.pexels.com/photo/round-white-ceramic-plates-2977515/",
+      "photographer": "Rene Terp",
+      "photographerProfile": "https://www.pexels.com/@reneterp/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/2977515/pexels-photo-2977515.jpeg",
+      "downloadedAt": "2026-11-29",
+      "width": 5760,
+      "height": 3840,
+      "sha256": "09b914855c083922abfa9d54bbf2b363397bc97ad6ca93d424aa2b97f0127b65",
+      "generated": false,
+      "uses": [
+        {
+          "id": "plating-mains",
+          "crop": null,
+          "retouch": [],
+          "alt": "Cooks in white jackets spooning onions onto plates of meat, asparagus and leaves, beside stacks of white plates on a steel counter."
+        }
+      ]
+    },
+    {
+      "master": "pexels-27177296.jpg",
+      "source": "pexels",
+      "pexelsId": 27177296,
+      "page": "https://www.pexels.com/photo/choice-of-food-on-table-27177296/",
+      "photographer": "Helena Lopes",
+      "photographerProfile": "https://www.pexels.com/@helenalopes/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/27177296/pexels-photo-27177296.jpeg",
+      "downloadedAt": "2026-11-29",
+      "width": 5472,
+      "height": 3648,
+      "sha256": "3ae9fb561808e38daacf4a82294cac10d234472d672d0894c3014e0c179c48fa",
+      "generated": false,
+      "uses": [
+        {
+          "id": "help-yourself",
+          "crop": null,
+          "retouch": [],
+          "alt": "Hands reaching into small bowls of olives, dips, preserves, almonds and bread laid out on a carved wooden table."
+        }
+      ]
+    },
+    {
+      "master": "pexels-5863641.jpg",
+      "source": "pexels",
+      "pexelsId": 5863641,
+      "page": "https://www.pexels.com/photo/snacks-laid-out-on-table-5863641/",
+      "photographer": "Rachel Claire",
+      "photographerProfile": "https://www.pexels.com/@rachel-claire/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/5863641/pexels-photo-5863641.jpeg",
+      "downloadedAt": "2026-11-29",
+      "width": 5472,
+      "height": 3648,
+      "sha256": "46e7415c633d371e9181fe8c3708801c792fc5b201c13dc8bc3b7456f71d47f1",
+      "generated": false,
+      "uses": [
+        {
+          "id": "grazing-on-stone",
+          "crop": null,
+          "retouch": [],
+          "alt": "Olives, a white dip, crackers, grilled halloumi, aubergine and tomato skewers laid out on a stone table, seen from above."
+        }
+      ]
+    },
+    {
+      "master": "pexels-8753680.jpg",
+      "source": "pexels",
+      "pexelsId": 8753680,
+      "page": "https://www.pexels.com/photo/a-person-holding-a-glass-of-red-wine-8753680/",
+      "photographer": "Team Picsfast",
+      "photographerProfile": "https://www.pexels.com/@picsfast/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/8753680/pexels-photo-8753680.jpeg",
+      "downloadedAt": "2026-11-29",
+      "width": 7269,
+      "height": 5502,
+      "sha256": "786a44d37053d830f838eb07bccfd1aad3a6caab4969cb9a68e418e45a3af407",
+      "generated": false,
+      "uses": [
+        {
+          "id": "feast-with-oysters",
+          "crop": null,
+          "retouch": [],
+          "alt": "Seen from above, a table of salads, oysters, cured meats, cheese, olives and fruit, with one hand pouring wine and another holding a glass."
+        }
+      ]
+    },
+    {
+      "master": "pexels-3757994.jpg",
+      "source": "pexels",
+      "pexelsId": 3757994,
+      "page": "https://www.pexels.com/photo/sliced-bread-and-cheese-on-the-table-3757994/",
+      "photographer": "Alexy Almond",
+      "photographerProfile": "https://www.pexels.com/@alexy-almond/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/3757994/pexels-photo-3757994.jpeg",
+      "downloadedAt": "2026-11-29",
+      "width": 5260,
+      "height": 3507,
+      "sha256": "6f9bb5595eb8e4dbb4f2b0006ccd6bb62a06844ce31f877f4b0fee1691be9cbd",
+      "generated": false,
+      "uses": [
+        {
+          "id": "breakfast-spread",
+          "crop": null,
+          "retouch": [],
+          "alt": "A breakfast table from above: roasted potatoes, tomatoes, cheese, ham, olives, salad and bread on a linen runner, with white plates and hands at the edges."
+        }
+      ]
+    },
+    {
+      "master": "pexels-8208726.jpg",
+      "source": "pexels",
+      "pexelsId": 8208726,
+      "page": "https://www.pexels.com/photo/desserts-on-a-tray-8208726/",
+      "photographer": "RDNE Stock project",
+      "photographerProfile": "https://www.pexels.com/@rdne/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/8208726/pexels-photo-8208726.jpeg",
+      "downloadedAt": "2026-11-29",
+      "width": 5520,
+      "height": 3680,
+      "sha256": "1cfb194b96ef02220d89d24aea1ce508ce9bb125971bdc0c027ab2824b1a098e",
+      "generated": false,
+      "uses": [
+        {
+          "id": "tea-and-cake",
+          "crop": null,
+          "retouch": [],
+          "alt": "A cake stand with a slice of sponge cake, a crème brûlée topped with a raspberry and a small chocolate mousse."
+        }
+      ]
+    },
+    {
+      "master": "pexels-3184191.jpg",
+      "source": "pexels",
+      "pexelsId": 3184191,
+      "page": "https://www.pexels.com/photo/food-on-the-table-3184191/",
+      "photographer": "fauxels",
+      "photographerProfile": "https://www.pexels.com/@fauxels/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/3184191/pexels-photo-3184191.jpeg",
+      "downloadedAt": "2026-11-29",
+      "width": 6000,
+      "height": 4004,
+      "sha256": "193ed461f01050985a3c6ea7c2f05c50bf0c8f8dcee74087835a716614b0ebb2",
+      "generated": false,
+      "uses": [
+        {
+          "id": "dinner-for-eight",
+          "crop": null,
+          "retouch": [],
+          "alt": "A wooden dining table from above, set for eight with plates of pasta and salad, a loaf, avocados, tomatoes and a jar of flowers, chairs pulled up around it."
+        }
+      ]
+    },
+    {
+      "master": "pexels-5852261.jpg",
+      "source": "pexels",
+      "pexelsId": 5852261,
+      "page": "https://www.pexels.com/photo/hummus-in-a-bowl-5852261/",
+      "photographer": "Antoni Shkraba",
+      "photographerProfile": "https://www.pexels.com/@shkrabaanthony/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/5852261/pexels-photo-5852261.jpeg",
+      "downloadedAt": "2026-11-29",
+      "width": 4000,
+      "height": 2667,
+      "sha256": "28a7aec7cfc625843357027338f0e613611e0330b1a2d12014834140f98b982d",
+      "generated": false,
+      "uses": [
+        {
+          "id": "crudites-platter",
+          "crop": null,
+          "retouch": [],
+          "alt": "A platter of hummus with olive oil, crackers, carrot and celery sticks, cherry tomatoes and basil on a pale marble surface."
+        }
+      ]
+    },
+    {
+      "master": "pexels-5638752.jpg",
+      "source": "pexels",
+      "pexelsId": 5638752,
+      "page": "https://www.pexels.com/photo/food-on-decorated-table-during-party-5638752/",
+      "photographer": "Askar Abayev",
+      "photographerProfile": "https://www.pexels.com/@askar-abayev/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/5638752/pexels-photo-5638752.jpeg",
+      "downloadedAt": "2026-11-29",
+      "width": 7967,
+      "height": 4535,
+      "sha256": "7b244d1551a5b22d93e447bd90a9f81214cfb5652a1fad9171234b8320031ea3",
+      "generated": false,
+      "uses": [
+        {
+          "id": "supper-in-hand",
+          "crop": null,
+          "retouch": [],
+          "alt": "Seen from above, hands at a long garden table eating pasta, bruschetta and salad, with candles, glasses and jugs of juice down the middle."
+        }
+      ]
+    },
+    {
+      "master": "pexels-5638471.jpg",
+      "source": "pexels",
+      "pexelsId": 5638471,
+      "page": "https://www.pexels.com/photo/a-table-setting-with-food-5638471/",
+      "photographer": "Askar Abayev",
+      "photographerProfile": "https://www.pexels.com/@askar-abayev/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/5638471/pexels-photo-5638471.jpeg",
+      "downloadedAt": "2026-11-29",
+      "width": 8256,
+      "height": 5504,
+      "sha256": "7f82f808c1dea143f0951d2e071bb4fca6f953cd802089a994f451aa081ff3c4",
+      "generated": false,
+      "uses": [
+        {
+          "id": "supper-laid",
+          "crop": null,
+          "retouch": [],
+          "alt": "A table laid outdoors for a meal: bruschetta on a board, a bowl of figs and grapes, glasses, candles, a jug of fruit water and plates with knotted napkins."
+        }
+      ]
+    },
+    {
+      "master": "pexels-5638267.jpg",
+      "source": "pexels",
+      "pexelsId": 5638267,
+      "page": "https://www.pexels.com/photo/a-close-up-shot-of-food-on-a-wooden-tray-5638267/",
+      "photographer": "Askar Abayev",
+      "photographerProfile": "https://www.pexels.com/@askar-abayev/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/5638267/pexels-photo-5638267.jpeg",
+      "downloadedAt": "2026-11-29",
+      "width": 8256,
+      "height": 5504,
+      "sha256": "13f39735d399ac4574afd94c22d87c2d27dcff7798078858931ade22c5fdd73f",
+      "generated": false,
+      "uses": [
+        {
+          "id": "supper-board",
+          "crop": null,
+          "retouch": [],
+          "alt": "Close up of bruschetta with tomato, mozzarella, olives and basil on a wooden board beside a bowl of figs, grapes and a pear in low sunlight."
+        }
+      ]
+    },
+    {
+      "master": "pexels-6043409.jpg",
+      "source": "pexels",
+      "pexelsId": 6043409,
+      "page": "https://www.pexels.com/photo/food-on-sticks-with-toppings-6043409/",
+      "photographer": "Kseniia Lopyreva",
+      "photographerProfile": "https://www.pexels.com/@kseniia-lopyreva-3299160/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/6043409/pexels-photo-6043409.jpeg",
+      "downloadedAt": "2026-11-29",
+      "width": 3840,
+      "height": 5760,
+      "sha256": "7ec68d12d94d553a474f0ad0ef93a2a223c93d217b6d553c6e8453b050c8c6c5",
+      "generated": false,
+      "uses": [
+        {
+          "id": "bites-on-picks",
+          "crop": null,
+          "retouch": [],
+          "alt": "Rows of small bites on picks on a dark tray: smoked salmon, cheese with grapes and mint, tomato and layered ham."
+        }
+      ]
+    },
+    {
+      "master": "pexels-4374578.jpg",
+      "source": "pexels",
+      "pexelsId": 4374578,
+      "page": "https://www.pexels.com/photo/sliced-vegetables-on-white-ceramic-bowl-4374578/",
+      "photographer": "Taryn Elliott",
+      "photographerProfile": "https://www.pexels.com/@taryn-elliott/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/4374578/pexels-photo-4374578.jpeg",
+      "downloadedAt": "2026-11-29",
+      "width": 3613,
+      "height": 5420,
+      "sha256": "577e18cac16ab99a4bcd21fa056cd0261a4bca95f5de62be905a34660b52a801",
+      "generated": false,
+      "uses": [
+        {
+          "id": "beetroot-board",
+          "crop": {
+            "left": 0,
+            "top": 2600,
+            "width": 3613,
+            "height": 2820
+          },
+          "retouch": [],
+          "alt": "A sharing board with a bowl of beetroot dip, olives, crackers, avocado, cucumber, tomatoes and broccoli, and glasses of red wine behind."
+        }
+      ]
+    },
+    {
+      "master": "pexels-17597408.jpg",
+      "source": "pexels",
+      "pexelsId": 17597408,
+      "page": "https://www.pexels.com/photo/a-bowl-with-a-healthy-salad-17597408/",
+      "photographer": "Rasul Yarichev",
+      "photographerProfile": "https://www.pexels.com/@rasul70/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/17597408/pexels-photo-17597408.jpeg",
+      "downloadedAt": "2026-11-29",
+      "width": 5184,
+      "height": 3888,
+      "sha256": "b24a92bc6c912252cee97229c32fc9e5a8e92812c60a09f974367a96d18648f4",
+      "generated": false,
+      "uses": [
+        {
+          "id": "grain-bowl",
+          "crop": null,
+          "retouch": [],
+          "alt": "A bowl of quinoa, roasted squash, chickpeas, spinach, avocado, soft cheese, tomato and lemon, seen from above on a white surface."
+        }
+      ]
+    },
+    {
+      "master": "pexels-15671409.jpg",
+      "source": "pexels",
+      "pexelsId": 15671409,
+      "page": "https://www.pexels.com/photo/hand-with-kitchen-spoon-over-plates-with-food-15671409/",
+      "photographer": "Luis Becerra Fotógrafo",
+      "photographerProfile": "https://www.pexels.com/@luisbecerrafotografo/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/15671409/pexels-photo-15671409.jpeg",
+      "downloadedAt": "2026-11-29",
+      "width": 3936,
+      "height": 2624,
+      "sha256": "2833e6c4cf739d71743fdce2030582faef4ff711406477f20daa98227fdaf851",
+      "generated": false,
+      "uses": [
+        {
+          "id": "saucing-plates",
+          "crop": null,
+          "retouch": [],
+          "alt": "A cook spooning sauce from a ladle onto a row of white plates on a stainless-steel counter."
+        }
+      ]
+    },
+    {
+      "master": "pexels-5039343.jpg",
+      "source": "pexels",
+      "pexelsId": 5039343,
+      "page": "https://www.pexels.com/photo/pinchos-on-the-plate-5039343/",
+      "photographer": "Leeloo The First",
+      "photographerProfile": "https://www.pexels.com/@leeloothefirst/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/5039343/pexels-photo-5039343.jpeg",
+      "downloadedAt": "2026-11-29",
+      "width": 3003,
+      "height": 4500,
+      "sha256": "182dec60835eac61378bc988349830be2411cd9a3742e318321a1c77c63d3435",
+      "generated": false,
+      "uses": [
+        {
+          "id": "salmon-on-slate",
+          "crop": null,
+          "retouch": [],
+          "alt": "Cubes of salmon topped with piped cream on knotted wooden picks, on a slate tray held out by someone in dark clothes."
+        }
+      ]
+    },
+    {
+      "master": "pexels-15671380.jpg",
+      "source": "pexels",
+      "pexelsId": 15671380,
+      "page": "https://www.pexels.com/photo/man-preparing-food-15671380/",
+      "photographer": "Luis Becerra Fotógrafo",
+      "photographerProfile": "https://www.pexels.com/@luisbecerrafotografo/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/15671380/pexels-photo-15671380.jpeg",
+      "downloadedAt": "2026-11-29",
+      "width": 6000,
+      "height": 4000,
+      "sha256": "7277e597f9aea839bb30e970db2a8eee7ea1c42da49d1e7fc30145aa64e9138b",
+      "generated": false,
+      "uses": [
+        {
+          "id": "grating-over-plates",
+          "crop": null,
+          "retouch": [],
+          "alt": "A cook grating cheese over a row of white plates on the counter of a professional kitchen."
+        }
+      ]
+    },
+    {
+      "master": "pexels-5638333.jpg",
+      "source": "pexels",
+      "pexelsId": 5638333,
+      "page": "https://www.pexels.com/photo/cooked-food-on-the-table-5638333/",
+      "photographer": "Askar Abayev",
+      "photographerProfile": "https://www.pexels.com/@askar-abayev/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/5638333/pexels-photo-5638333.jpeg",
+      "downloadedAt": "2026-11-29",
+      "width": 8222,
+      "height": 5481,
+      "sha256": "1cb53a79a700637dc3802b2b30295df8ef85f87221f25541d4b1958ebe0d5d4a",
+      "generated": false,
+      "uses": [
+        {
+          "id": "table-in-the-sun",
+          "crop": null,
+          "retouch": [],
+          "alt": "Bruschetta, a wooden bowl of potatoes and mushrooms and a bowl of figs and grapes on a white-clothed table, with candles, glasses and knotted napkins."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,425 @@
+{
+  "about": "The bundled photographs of this starter: real stock photographs from Pexels, under the Pexels licence (not MIT) — see PHOTOS.md. `master` names the original file, kept outside the repository (the collection's git-ignored masters/ folder); `crop` and `retouch` are in the original's pixels (after its EXIF rotation). scripts/process-photos.mjs turns each into public/photos/<id>-<width>.avif|webp and src/site/photos.generated.ts. No retouching: one photograph is cropped to leave out a board game beside the food.",
+  "photos": [
+    {
+      "id": "table-from-above",
+      "master": "pexels-5638329.jpg",
+      "source": {
+        "site": "pexels",
+        "id": 5638329,
+        "page": "https://www.pexels.com/photo/high-angle-shot-of-a-dining-table-5638329/",
+        "photographer": "Askar Abayev",
+        "profile": "https://www.pexels.com/@askar-abayev/"
+      },
+      "widths": [
+        800,
+        1280,
+        1920,
+        2560
+      ],
+      "alt": "A long wooden table in a garden seen from directly above: a white runner down the middle with bruschetta on a board, a grain salad, potatoes and mushrooms, fruit, candles and jugs, and plates with knotted linen napkins on both sides."
+    },
+    {
+      "id": "plates-on-the-pass",
+      "master": "pexels-15671410.jpg",
+      "source": {
+        "site": "pexels",
+        "id": 15671410,
+        "page": "https://www.pexels.com/photo/hand-in-glove-putting-food-on-plates-15671410/",
+        "photographer": "Luis Becerra Fotógrafo",
+        "profile": "https://www.pexels.com/@luisbecerrafotografo/"
+      },
+      "widths": [
+        480,
+        800,
+        1200,
+        1600
+      ],
+      "alt": "Rows of white plates on a stainless-steel counter in a kitchen, each with a wrapped parcel of food, and a gloved hand setting one in place."
+    },
+    {
+      "id": "canapes-in-glasses",
+      "master": "pexels-4959842.jpg",
+      "source": {
+        "site": "pexels",
+        "id": 4959842,
+        "page": "https://www.pexels.com/photo/finger-food-in-small-glasses-on-table-4959842/",
+        "photographer": "Kseniia Lopyreva",
+        "profile": "https://www.pexels.com/@kseniia-lopyreva-3299160/"
+      },
+      "widths": [
+        480,
+        800,
+        1200,
+        1600
+      ],
+      "alt": "Small glasses of finger food on picks — grapes, cheese, prawns and olives — set out in rows on a white table."
+    },
+    {
+      "id": "bowls-in-the-sun",
+      "master": "pexels-1640770.jpg",
+      "source": {
+        "site": "pexels",
+        "id": 1640770,
+        "page": "https://www.pexels.com/photo/photo-of-vegetable-salad-in-bowls-1640770/",
+        "photographer": "Ella Olsson",
+        "profile": "https://www.pexels.com/@ella-olsson-572949/"
+      },
+      "widths": [
+        480,
+        800,
+        1200,
+        1600
+      ],
+      "alt": "Two bowls of rice, roasted vegetables, avocado and herbs seen from above on a pale table in sunlight, with lime wedges, an avocado half and a glass of water."
+    },
+    {
+      "id": "bruschetta-and-grains",
+      "master": "pexels-5638469.jpg",
+      "source": {
+        "site": "pexels",
+        "id": 5638469,
+        "page": "https://www.pexels.com/photo/cooked-food-on-the-table-5638469/",
+        "photographer": "Askar Abayev",
+        "profile": "https://www.pexels.com/@askar-abayev/"
+      },
+      "widths": [
+        480,
+        800,
+        1200,
+        1600
+      ],
+      "alt": "Bruschetta with tomato, mozzarella and olives on a long board beside a dish of grain salad with avocado and quail eggs, on a white table runner with candles and glasses."
+    },
+    {
+      "id": "plating-mains",
+      "master": "pexels-2977515.jpg",
+      "source": {
+        "site": "pexels",
+        "id": 2977515,
+        "page": "https://www.pexels.com/photo/round-white-ceramic-plates-2977515/",
+        "photographer": "Rene Terp",
+        "profile": "https://www.pexels.com/@reneterp/"
+      },
+      "widths": [
+        480,
+        800,
+        1200,
+        1600
+      ],
+      "alt": "Cooks in white jackets spooning onions onto plates of meat, asparagus and leaves, beside stacks of white plates on a steel counter."
+    },
+    {
+      "id": "help-yourself",
+      "master": "pexels-27177296.jpg",
+      "source": {
+        "site": "pexels",
+        "id": 27177296,
+        "page": "https://www.pexels.com/photo/choice-of-food-on-table-27177296/",
+        "photographer": "Helena Lopes",
+        "profile": "https://www.pexels.com/@helenalopes/"
+      },
+      "widths": [
+        480,
+        800,
+        1200,
+        1600
+      ],
+      "alt": "Hands reaching into small bowls of olives, dips, preserves, almonds and bread laid out on a carved wooden table."
+    },
+    {
+      "id": "grazing-on-stone",
+      "master": "pexels-5863641.jpg",
+      "source": {
+        "site": "pexels",
+        "id": 5863641,
+        "page": "https://www.pexels.com/photo/snacks-laid-out-on-table-5863641/",
+        "photographer": "Rachel Claire",
+        "profile": "https://www.pexels.com/@rachel-claire/"
+      },
+      "widths": [
+        480,
+        800,
+        1200,
+        1600
+      ],
+      "alt": "Olives, a white dip, crackers, grilled halloumi, aubergine and tomato skewers laid out on a stone table, seen from above."
+    },
+    {
+      "id": "feast-with-oysters",
+      "master": "pexels-8753680.jpg",
+      "source": {
+        "site": "pexels",
+        "id": 8753680,
+        "page": "https://www.pexels.com/photo/a-person-holding-a-glass-of-red-wine-8753680/",
+        "photographer": "Team Picsfast",
+        "profile": "https://www.pexels.com/@picsfast/"
+      },
+      "widths": [
+        480,
+        800,
+        1200,
+        1600
+      ],
+      "alt": "Seen from above, a table of salads, oysters, cured meats, cheese, olives and fruit, with one hand pouring wine and another holding a glass."
+    },
+    {
+      "id": "breakfast-spread",
+      "master": "pexels-3757994.jpg",
+      "source": {
+        "site": "pexels",
+        "id": 3757994,
+        "page": "https://www.pexels.com/photo/sliced-bread-and-cheese-on-the-table-3757994/",
+        "photographer": "Alexy Almond",
+        "profile": "https://www.pexels.com/@alexy-almond/"
+      },
+      "widths": [
+        480,
+        800,
+        1200,
+        1600
+      ],
+      "alt": "A breakfast table from above: roasted potatoes, tomatoes, cheese, ham, olives, salad and bread on a linen runner, with white plates and hands at the edges."
+    },
+    {
+      "id": "tea-and-cake",
+      "master": "pexels-8208726.jpg",
+      "source": {
+        "site": "pexels",
+        "id": 8208726,
+        "page": "https://www.pexels.com/photo/desserts-on-a-tray-8208726/",
+        "photographer": "RDNE Stock project",
+        "profile": "https://www.pexels.com/@rdne/"
+      },
+      "widths": [
+        480,
+        800,
+        1200,
+        1600
+      ],
+      "alt": "A cake stand with a slice of sponge cake, a crème brûlée topped with a raspberry and a small chocolate mousse."
+    },
+    {
+      "id": "dinner-for-eight",
+      "master": "pexels-3184191.jpg",
+      "source": {
+        "site": "pexels",
+        "id": 3184191,
+        "page": "https://www.pexels.com/photo/food-on-the-table-3184191/",
+        "photographer": "fauxels",
+        "profile": "https://www.pexels.com/@fauxels/"
+      },
+      "widths": [
+        480,
+        800,
+        1200,
+        1600
+      ],
+      "alt": "A wooden dining table from above, set for eight with plates of pasta and salad, a loaf, avocados, tomatoes and a jar of flowers, chairs pulled up around it."
+    },
+    {
+      "id": "crudites-platter",
+      "master": "pexels-5852261.jpg",
+      "source": {
+        "site": "pexels",
+        "id": 5852261,
+        "page": "https://www.pexels.com/photo/hummus-in-a-bowl-5852261/",
+        "photographer": "Antoni Shkraba",
+        "profile": "https://www.pexels.com/@shkrabaanthony/"
+      },
+      "widths": [
+        480,
+        800,
+        1200,
+        1600
+      ],
+      "alt": "A platter of hummus with olive oil, crackers, carrot and celery sticks, cherry tomatoes and basil on a pale marble surface."
+    },
+    {
+      "id": "supper-in-hand",
+      "master": "pexels-5638752.jpg",
+      "source": {
+        "site": "pexels",
+        "id": 5638752,
+        "page": "https://www.pexels.com/photo/food-on-decorated-table-during-party-5638752/",
+        "photographer": "Askar Abayev",
+        "profile": "https://www.pexels.com/@askar-abayev/"
+      },
+      "widths": [
+        480,
+        800,
+        1200,
+        1600
+      ],
+      "alt": "Seen from above, hands at a long garden table eating pasta, bruschetta and salad, with candles, glasses and jugs of juice down the middle."
+    },
+    {
+      "id": "supper-laid",
+      "master": "pexels-5638471.jpg",
+      "source": {
+        "site": "pexels",
+        "id": 5638471,
+        "page": "https://www.pexels.com/photo/a-table-setting-with-food-5638471/",
+        "photographer": "Askar Abayev",
+        "profile": "https://www.pexels.com/@askar-abayev/"
+      },
+      "widths": [
+        480,
+        800,
+        1200,
+        1600
+      ],
+      "alt": "A table laid outdoors for a meal: bruschetta on a board, a bowl of figs and grapes, glasses, candles, a jug of fruit water and plates with knotted napkins."
+    },
+    {
+      "id": "supper-board",
+      "master": "pexels-5638267.jpg",
+      "source": {
+        "site": "pexels",
+        "id": 5638267,
+        "page": "https://www.pexels.com/photo/a-close-up-shot-of-food-on-a-wooden-tray-5638267/",
+        "photographer": "Askar Abayev",
+        "profile": "https://www.pexels.com/@askar-abayev/"
+      },
+      "widths": [
+        480,
+        800,
+        1200,
+        1600
+      ],
+      "alt": "Close up of bruschetta with tomato, mozzarella, olives and basil on a wooden board beside a bowl of figs, grapes and a pear in low sunlight."
+    },
+    {
+      "id": "bites-on-picks",
+      "master": "pexels-6043409.jpg",
+      "source": {
+        "site": "pexels",
+        "id": 6043409,
+        "page": "https://www.pexels.com/photo/food-on-sticks-with-toppings-6043409/",
+        "photographer": "Kseniia Lopyreva",
+        "profile": "https://www.pexels.com/@kseniia-lopyreva-3299160/"
+      },
+      "widths": [
+        480,
+        800,
+        1200,
+        1600
+      ],
+      "alt": "Rows of small bites on picks on a dark tray: smoked salmon, cheese with grapes and mint, tomato and layered ham."
+    },
+    {
+      "id": "beetroot-board",
+      "master": "pexels-4374578.jpg",
+      "source": {
+        "site": "pexels",
+        "id": 4374578,
+        "page": "https://www.pexels.com/photo/sliced-vegetables-on-white-ceramic-bowl-4374578/",
+        "photographer": "Taryn Elliott",
+        "profile": "https://www.pexels.com/@taryn-elliott/"
+      },
+      "crop": {
+        "left": 0,
+        "top": 2600,
+        "width": 3613,
+        "height": 2820
+      },
+      "widths": [
+        480,
+        800,
+        1200,
+        1600
+      ],
+      "alt": "A sharing board with a bowl of beetroot dip, olives, crackers, avocado, cucumber, tomatoes and broccoli, and glasses of red wine behind."
+    },
+    {
+      "id": "grain-bowl",
+      "master": "pexels-17597408.jpg",
+      "source": {
+        "site": "pexels",
+        "id": 17597408,
+        "page": "https://www.pexels.com/photo/a-bowl-with-a-healthy-salad-17597408/",
+        "photographer": "Rasul Yarichev",
+        "profile": "https://www.pexels.com/@rasul70/"
+      },
+      "widths": [
+        480,
+        800,
+        1200,
+        1600
+      ],
+      "alt": "A bowl of quinoa, roasted squash, chickpeas, spinach, avocado, soft cheese, tomato and lemon, seen from above on a white surface."
+    },
+    {
+      "id": "saucing-plates",
+      "master": "pexels-15671409.jpg",
+      "source": {
+        "site": "pexels",
+        "id": 15671409,
+        "page": "https://www.pexels.com/photo/hand-with-kitchen-spoon-over-plates-with-food-15671409/",
+        "photographer": "Luis Becerra Fotógrafo",
+        "profile": "https://www.pexels.com/@luisbecerrafotografo/"
+      },
+      "widths": [
+        480,
+        800,
+        1200,
+        1600
+      ],
+      "alt": "A cook spooning sauce from a ladle onto a row of white plates on a stainless-steel counter."
+    },
+    {
+      "id": "salmon-on-slate",
+      "master": "pexels-5039343.jpg",
+      "source": {
+        "site": "pexels",
+        "id": 5039343,
+        "page": "https://www.pexels.com/photo/pinchos-on-the-plate-5039343/",
+        "photographer": "Leeloo The First",
+        "profile": "https://www.pexels.com/@leeloothefirst/"
+      },
+      "widths": [
+        480,
+        800,
+        1200,
+        1600
+      ],
+      "alt": "Cubes of salmon topped with piped cream on knotted wooden picks, on a slate tray held out by someone in dark clothes."
+    },
+    {
+      "id": "grating-over-plates",
+      "master": "pexels-15671380.jpg",
+      "source": {
+        "site": "pexels",
+        "id": 15671380,
+        "page": "https://www.pexels.com/photo/man-preparing-food-15671380/",
+        "photographer": "Luis Becerra Fotógrafo",
+        "profile": "https://www.pexels.com/@luisbecerrafotografo/"
+      },
+      "widths": [
+        480,
+        800,
+        1200,
+        1600
+      ],
+      "alt": "A cook grating cheese over a row of white plates on the counter of a professional kitchen."
+    },
+    {
+      "id": "table-in-the-sun",
+      "master": "pexels-5638333.jpg",
+      "source": {
+        "site": "pexels",
+        "id": 5638333,
+        "page": "https://www.pexels.com/photo/cooked-food-on-the-table-5638333/",
+        "photographer": "Askar Abayev",
+        "profile": "https://www.pexels.com/@askar-abayev/"
+      },
+      "widths": [
+        480,
+        800,
+        1200,
+        1600
+      ],
+      "alt": "Bruschetta, a wooden bowl of potatoes and mushrooms and a bowl of figs and grapes on a white-clothed table, with candles, glasses and knotted napkins."
+    }
+  ]
+}
