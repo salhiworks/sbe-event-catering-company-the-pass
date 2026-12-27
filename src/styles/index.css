@@ -2846,3 +2846,35 @@ textarea.input {
     animation: none !important;
   }
 }
+
+/* A long business name wraps between its words on phones, and the buttons keep their place. A name that fits on one line looks the same as before. */
+@media (max-width: 71.99em) {
+  .masthead .brand {
+    flex: 0 1 auto;
+    min-width: 0;
+  }
+
+  .masthead .wordmark,
+  .masthead .wordmark-name {
+    min-width: 0;
+    white-space: normal;
+    overflow-wrap: anywhere;
+  }
+
+  .masthead .nav-narrow {
+    flex: none;
+  }
+}
+
+@media (max-width: 40em) {
+  .masthead .wordmark-name.is-long {
+    font-size: 1.15rem;
+    line-height: 1.08;
+  }
+}
+
+@media (max-width: 22.5em) {
+  .masthead .wordmark-name.is-long {
+    font-size: 1rem;
+  }
+}
